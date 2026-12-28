@@ -1,0 +1,11 @@
+{
+  "qa": {
+    "overview": [],
+    "findings": [],
+    "approved": [],
+    "dark": [],
+    "mobile": []
+  },
+  "errors": [],
+  "workflow": "passed"
+}

@@ -1,0 +1,70 @@
+{
+  "$defs": {
+    "Citation": {
+      "properties": {
+        "evidence_id": {
+          "title": "Evidence Id",
+          "type": "string"
+        },
+        "chunk_id": {
+          "title": "Chunk Id",
+          "type": "string"
+        },
+        "passage": {
+          "title": "Passage",
+          "type": "string"
+        }
+      },
+      "required": [
+        "evidence_id",
+        "chunk_id",
+        "passage"
+      ],
+      "title": "Citation",
+      "type": "object"
+    },
+    "Mapping": {
+      "properties": {
+        "element": {
+          "title": "Element",
+          "type": "string"
+        },
+        "citations": {
+          "default": [],
+          "items": {
+            "$ref": "#/$defs/Citation"
+          },
+          "title": "Citations",
+          "type": "array"
+        }
+      },
+      "required": [
+        "element"
+      ],
+      "title": "Mapping",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "mappings": {
+      "items": {
+        "$ref": "#/$defs/Mapping"
+      },
+      "title": "Mappings",
+      "type": "array"
+    },
+    "conflicts": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Conflicts",
+      "type": "array"
+    }
+  },
+  "required": [
+    "mappings"
+  ],
+  "title": "ModelFinding",
+  "type": "object"
+}

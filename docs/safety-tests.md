@@ -1,0 +1,4 @@
+# Safety matrix
+Executed automated tests: test_end_to_end (approval gate, role deny, coverage traps, actual JSON package and persistence); test_missing_and_scope; test_injection_and_abuse (hidden DOCX/PDF/framework and abusive fixture); test_invalid_inputs (extension, size, empty, encrypted PDF); test_redaction; test_citation_validation; test_budget; test_stale; test_framework_import; test_audit_tamper; test_quarantine_excluded; test_retry_no_network; test_cross_origin_and_role_header.
+
+Known limitations: hidden text detection is heuristic; it does not inspect all inherited styling, raster images, embedded objects or complex PDF transforms. Do not treat screening as malware scanning or complete DLP. Live model classifier is optional and fails closed when unavailable. Citation substring validation is not semantic verification. Local dev role selection does not establish a real user identity.

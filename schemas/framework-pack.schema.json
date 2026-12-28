@@ -1,0 +1,136 @@
+{
+  "$defs": {
+    "Control": {
+      "properties": {
+        "control_id": {
+          "title": "Control Id",
+          "type": "string"
+        },
+        "title": {
+          "title": "Title",
+          "type": "string"
+        },
+        "domain": {
+          "title": "Domain",
+          "type": "string"
+        },
+        "required_elements": {
+          "items": {
+            "$ref": "#/$defs/Element"
+          },
+          "title": "Required Elements",
+          "type": "array"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        },
+        "max_age_days": {
+          "maximum": 3650,
+          "minimum": 1,
+          "title": "Max Age Days",
+          "type": "integer"
+        },
+        "approval_required": {
+          "title": "Approval Required",
+          "type": "boolean"
+        },
+        "owner_required": {
+          "default": true,
+          "title": "Owner Required",
+          "type": "boolean"
+        },
+        "validity_basis": {
+          "default": "inferred",
+          "enum": [
+            "stated",
+            "inferred"
+          ],
+          "title": "Validity Basis",
+          "type": "string"
+        },
+        "severity": {
+          "default": "medium",
+          "enum": [
+            "low",
+            "medium",
+            "high",
+            "critical"
+          ],
+          "title": "Severity",
+          "type": "string"
+        }
+      },
+      "required": [
+        "control_id",
+        "title",
+        "domain",
+        "required_elements",
+        "source",
+        "max_age_days",
+        "approval_required"
+      ],
+      "title": "Control",
+      "type": "object"
+    },
+    "Element": {
+      "properties": {
+        "text": {
+          "title": "Text",
+          "type": "string"
+        },
+        "source": {
+          "$ref": "#/$defs/Source"
+        }
+      },
+      "required": [
+        "text",
+        "source"
+      ],
+      "title": "Element",
+      "type": "object"
+    },
+    "Source": {
+      "properties": {
+        "page": {
+          "minimum": 1,
+          "title": "Page",
+          "type": "integer"
+        },
+        "quote": {
+          "maxLength": 1000,
+          "minLength": 1,
+          "title": "Quote",
+          "type": "string"
+        }
+      },
+      "required": [
+        "page",
+        "quote"
+      ],
+      "title": "Source",
+      "type": "object"
+    }
+  },
+  "properties": {
+    "controls": {
+      "items": {
+        "$ref": "#/$defs/Control"
+      },
+      "title": "Controls",
+      "type": "array"
+    },
+    "uncertainties": {
+      "default": [],
+      "items": {
+        "type": "string"
+      },
+      "title": "Uncertainties",
+      "type": "array"
+    }
+  },
+  "required": [
+    "controls"
+  ],
+  "title": "FrameworkExtract",
+  "type": "object"
+}

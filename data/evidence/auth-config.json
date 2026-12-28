@@ -1,0 +1,8 @@
+{
+  "control_tags": "PR.AA-03, NW-09",
+  "assertion": "authentication configuration; MFA enabled",
+  "review_date": "2026-12-01",
+  "approver": "Demo Reviewer",
+  "owner": "Synthetic Security Team",
+  "password_max_age_days": 180
+}

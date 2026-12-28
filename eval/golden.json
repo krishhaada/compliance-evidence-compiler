@@ -1,0 +1,11 @@
+{
+  "framework_id":"nist-csf-2-subset",
+  "as_of":"2026-12-28",
+  "expected":{
+    "GV.OC-01":"adequate","GV.RR-01":"partial","GV.PO-01":"partial","GV.SC-01":"adequate",
+    "ID.AM-01":"adequate","ID.RA-01":"adequate","ID.IM-01":"adequate","PR.AA-01":"adequate",
+    "PR.AA-03":"partial","PR.AA-05":"partial","PR.AT-01":"adequate","PR.DS-01":"adequate","PR.PS-01":"adequate",
+    "DE.CM-01":"adequate","DE.CM-09":"missing","DE.AE-02":"adequate","RS.MA-01":"adequate","RS.CO-02":"missing",
+    "RC.RP-01":"partial","RC.CO-03":"missing"
+  }
+}

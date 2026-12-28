@@ -1,0 +1,13 @@
+.env
+.env.*
+.venv
+var
+ui/node_modules
+**/__pycache__
+.pytest_cache
+.git
+.upgrade-backups
+*.backup
+*.db
+*.sqlite*
+private-evidence

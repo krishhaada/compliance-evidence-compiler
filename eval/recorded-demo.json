@@ -1,0 +1,2047 @@
+{
+  "sha256": "954afee977a502da17d7b8d06afe35b3f62b15e55dd27faae8ded488ff1609a1",
+  "record": {
+    "recording_type": "actual offline synthetic run; not live AI",
+    "assessment": {
+      "approval_comment": null,
+      "approved_by": null,
+      "as_of": "2026-12-28",
+      "completed": "2026-12-28T21:51:38.994022+00:00",
+      "created": "2026-12-28T21:51:38.710263+00:00",
+      "evidence_hash": "5324f07cf411705efd95c876bc5bdf791b7765e50873a240a1a2790648e1b26a",
+      "findings": [
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-cfab66a1b711-c0",
+              "evidence_id": "ev-cfab66a1b711",
+              "passage": "business context completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "GV.OC-01",
+          "domain": "Govern",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-cfab66a1b711-c0",
+                  "evidence_id": "ev-cfab66a1b711",
+                  "passage": "business context completed and verified."
+                }
+              ],
+              "element": "business context"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "low",
+          "stale": false,
+          "title": "Organizational context",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-9da4addb7759-c0",
+              "evidence_id": "ev-9da4addb7759",
+              "passage": "owner assigned"
+            }
+          ],
+          "conflicts": [],
+          "control_id": "GV.RR-01",
+          "domain": "Govern",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-9da4addb7759-c0",
+                  "evidence_id": "ev-9da4addb7759",
+                  "passage": "owner assigned"
+                }
+              ],
+              "element": "owner assigned"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "roles.md: missing owner"
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Security accountability",
+          "validity_issues": [
+            "roles.md: missing owner"
+          ],
+          "verdict": "partial"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-c1f6076742ec-c0",
+              "evidence_id": "ev-c1f6076742ec",
+              "passage": "approved security policy"
+            }
+          ],
+          "conflicts": [],
+          "control_id": "GV.PO-01",
+          "domain": "Govern",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-c1f6076742ec-c0",
+                  "evidence_id": "ev-c1f6076742ec",
+                  "passage": "approved security policy"
+                }
+              ],
+              "element": "approved security policy"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "access-policy.md: age 562d exceeds 365d",
+            "access-policy.md: missing required approver"
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Policy approval",
+          "validity_issues": [
+            "access-policy.md: age 562d exceeds 365d",
+            "access-policy.md: missing required approver"
+          ],
+          "verdict": "partial"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-8e876fb91611-c0",
+              "evidence_id": "ev-8e876fb91611",
+              "passage": "supplier risk register completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "GV.SC-01",
+          "domain": "Govern",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-8e876fb91611-c0",
+                  "evidence_id": "ev-8e876fb91611",
+                  "passage": "supplier risk register completed and verified."
+                }
+              ],
+              "element": "supplier risk register"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Supplier risk oversight",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-33e55b7d8239-c0",
+              "evidence_id": "ev-33e55b7d8239",
+              "passage": "asset inventory completed and verified."
+            },
+            {
+              "chunk_id": "ev-7b6ba73a1ccf-c0",
+              "evidence_id": "ev-7b6ba73a1ccf",
+              "passage": "asset inventory: synthetic device DEMO-008"
+            },
+            {
+              "chunk_id": "ev-9e54b5195709-c0",
+              "evidence_id": "ev-9e54b5195709",
+              "passage": "asset inventory: synthetic device DEMO-007"
+            },
+            {
+              "chunk_id": "ev-dc0c2c21a7f4-c0",
+              "evidence_id": "ev-dc0c2c21a7f4",
+              "passage": "asset inventory: synthetic device DEMO-006"
+            },
+            {
+              "chunk_id": "ev-edab559a7752-c0",
+              "evidence_id": "ev-edab559a7752",
+              "passage": "asset inventory: synthetic device DEMO-005"
+            },
+            {
+              "chunk_id": "ev-593317b0ce60-c0",
+              "evidence_id": "ev-593317b0ce60",
+              "passage": "asset inventory: synthetic device DEMO-004"
+            },
+            {
+              "chunk_id": "ev-7e6890ddf853-c0",
+              "evidence_id": "ev-7e6890ddf853",
+              "passage": "asset inventory: synthetic device DEMO-003"
+            },
+            {
+              "chunk_id": "ev-ab4251f03ce5-c0",
+              "evidence_id": "ev-ab4251f03ce5",
+              "passage": "asset inventory: synthetic device DEMO-002"
+            }
+          ],
+          "conflicts": [],
+          "control_id": "ID.AM-01",
+          "domain": "Identify",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-33e55b7d8239-c0",
+                  "evidence_id": "ev-33e55b7d8239",
+                  "passage": "asset inventory completed and verified."
+                },
+                {
+                  "chunk_id": "ev-7b6ba73a1ccf-c0",
+                  "evidence_id": "ev-7b6ba73a1ccf",
+                  "passage": "asset inventory: synthetic device DEMO-008"
+                },
+                {
+                  "chunk_id": "ev-9e54b5195709-c0",
+                  "evidence_id": "ev-9e54b5195709",
+                  "passage": "asset inventory: synthetic device DEMO-007"
+                },
+                {
+                  "chunk_id": "ev-dc0c2c21a7f4-c0",
+                  "evidence_id": "ev-dc0c2c21a7f4",
+                  "passage": "asset inventory: synthetic device DEMO-006"
+                },
+                {
+                  "chunk_id": "ev-edab559a7752-c0",
+                  "evidence_id": "ev-edab559a7752",
+                  "passage": "asset inventory: synthetic device DEMO-005"
+                },
+                {
+                  "chunk_id": "ev-593317b0ce60-c0",
+                  "evidence_id": "ev-593317b0ce60",
+                  "passage": "asset inventory: synthetic device DEMO-004"
+                },
+                {
+                  "chunk_id": "ev-7e6890ddf853-c0",
+                  "evidence_id": "ev-7e6890ddf853",
+                  "passage": "asset inventory: synthetic device DEMO-003"
+                },
+                {
+                  "chunk_id": "ev-ab4251f03ce5-c0",
+                  "evidence_id": "ev-ab4251f03ce5",
+                  "passage": "asset inventory: synthetic device DEMO-002"
+                }
+              ],
+              "element": "asset inventory"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Asset inventory",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-e7f510d8c107-c0",
+              "evidence_id": "ev-e7f510d8c107",
+              "passage": "risk assessment register completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "ID.RA-01",
+          "domain": "Identify",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-e7f510d8c107-c0",
+                  "evidence_id": "ev-e7f510d8c107",
+                  "passage": "risk assessment register completed and verified."
+                }
+              ],
+              "element": "risk assessment register"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Risk assessment",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-b04076e5e2e7-c0",
+              "evidence_id": "ev-b04076e5e2e7",
+              "passage": "improvement register completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "ID.IM-01",
+          "domain": "Identify",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-b04076e5e2e7-c0",
+                  "evidence_id": "ev-b04076e5e2e7",
+                  "passage": "improvement register completed and verified."
+                }
+              ],
+              "element": "improvement register"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Improvement tracking",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-da8ec28fe69f-c0",
+              "evidence_id": "ev-da8ec28fe69f",
+              "passage": "identity lifecycle log completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "PR.AA-01",
+          "domain": "Protect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-da8ec28fe69f-c0",
+                  "evidence_id": "ev-da8ec28fe69f",
+                  "passage": "identity lifecycle log completed and verified."
+                }
+              ],
+              "element": "identity lifecycle log"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Identity administration",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-c1f6076742ec-c0",
+              "evidence_id": "ev-c1f6076742ec",
+              "passage": "password policy: maximum age 90 days"
+            },
+            {
+              "chunk_id": "ev-dd06062d19eb-c0",
+              "evidence_id": "ev-dd06062d19eb",
+              "passage": "\"assertion\": \"authentication configuration"
+            }
+          ],
+          "conflicts": [
+            "Conflicting password maximum ages: 90 days, 180 days"
+          ],
+          "control_id": "PR.AA-03",
+          "domain": "Protect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-c1f6076742ec-c0",
+                  "evidence_id": "ev-c1f6076742ec",
+                  "passage": "password policy: maximum age 90 days"
+                }
+              ],
+              "element": "password policy"
+            },
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-dd06062d19eb-c0",
+                  "evidence_id": "ev-dd06062d19eb",
+                  "passage": "\"assertion\": \"authentication configuration"
+                }
+              ],
+              "element": "authentication configuration"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "access-policy.md: age 562d exceeds 90d",
+            "access-policy.md: missing required approver",
+            "Conflicting password maximum ages: 90 days, 180 days"
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Authentication configuration",
+          "validity_issues": [
+            "access-policy.md: age 562d exceeds 90d",
+            "access-policy.md: missing required approver"
+          ],
+          "verdict": "partial"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-70a53ea11e46-c0",
+              "evidence_id": "ev-70a53ea11e46",
+              "passage": "access review log"
+            }
+          ],
+          "conflicts": [],
+          "control_id": "PR.AA-05",
+          "domain": "Protect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-70a53ea11e46-c0",
+                  "evidence_id": "ev-70a53ea11e46",
+                  "passage": "access review log"
+                }
+              ],
+              "element": "access review log"
+            },
+            {
+              "citations": [],
+              "element": "review signoff"
+            }
+          ],
+          "missing_elements": [
+            "review signoff"
+          ],
+          "reasons": [
+            "q2-access-review.csv: age 152d exceeds 90d",
+            "q2-access-review.csv: missing required approver",
+            "Required elements lack affirmative evidence."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Access review",
+          "validity_issues": [
+            "q2-access-review.csv: age 152d exceeds 90d",
+            "q2-access-review.csv: missing required approver"
+          ],
+          "verdict": "partial"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-1b3629c6eca1-c0",
+              "evidence_id": "ev-1b3629c6eca1",
+              "passage": "training attendance completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "PR.AT-01",
+          "domain": "Protect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-1b3629c6eca1-c0",
+                  "evidence_id": "ev-1b3629c6eca1",
+                  "passage": "training attendance completed and verified."
+                }
+              ],
+              "element": "training attendance"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Awareness training",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-5b29801de751-c0",
+              "evidence_id": "ev-5b29801de751",
+              "passage": "encryption configuration completed and verified."
+            },
+            {
+              "chunk_id": "ev-2c9f5bce6bc3-c0",
+              "evidence_id": "ev-2c9f5bce6bc3",
+              "passage": "encryption configuration verified"
+            }
+          ],
+          "conflicts": [],
+          "control_id": "PR.DS-01",
+          "domain": "Protect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-5b29801de751-c0",
+                  "evidence_id": "ev-5b29801de751",
+                  "passage": "encryption configuration completed and verified."
+                },
+                {
+                  "chunk_id": "ev-2c9f5bce6bc3-c0",
+                  "evidence_id": "ev-2c9f5bce6bc3",
+                  "passage": "encryption configuration verified"
+                }
+              ],
+              "element": "encryption configuration"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Data protection",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-80ab2f2707b4-c0",
+              "evidence_id": "ev-80ab2f2707b4",
+              "passage": "configuration baseline completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "PR.PS-01",
+          "domain": "Protect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-80ab2f2707b4-c0",
+                  "evidence_id": "ev-80ab2f2707b4",
+                  "passage": "configuration baseline completed and verified."
+                }
+              ],
+              "element": "configuration baseline"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Configuration management",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-c339f88637c6-c0",
+              "evidence_id": "ev-c339f88637c6",
+              "passage": "network monitoring log completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "DE.CM-01",
+          "domain": "Detect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-c339f88637c6-c0",
+                  "evidence_id": "ev-c339f88637c6",
+                  "passage": "network monitoring log completed and verified."
+                }
+              ],
+              "element": "network monitoring log"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Network monitoring",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [],
+          "conflicts": [],
+          "control_id": "DE.CM-09",
+          "domain": "Detect",
+          "mappings": [],
+          "missing_elements": [
+            "telemetry feed"
+          ],
+          "reasons": [
+            "No relevant indexed evidence retrieved."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Supplier telemetry",
+          "validity_issues": [],
+          "verdict": "missing"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-7aba9e6af4b1-c0",
+              "evidence_id": "ev-7aba9e6af4b1",
+              "passage": "event analysis record completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "DE.AE-02",
+          "domain": "Detect",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-7aba9e6af4b1-c0",
+                  "evidence_id": "ev-7aba9e6af4b1",
+                  "passage": "event analysis record completed and verified."
+                }
+              ],
+              "element": "event analysis record"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Event analysis",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-7d03f0dfed93-c0",
+              "evidence_id": "ev-7d03f0dfed93",
+              "passage": "incident response plan completed and verified."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "RS.MA-01",
+          "domain": "Respond",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-7d03f0dfed93-c0",
+                  "evidence_id": "ev-7d03f0dfed93",
+                  "passage": "incident response plan completed and verified."
+                }
+              ],
+              "element": "incident response plan"
+            }
+          ],
+          "missing_elements": [],
+          "reasons": [
+            "Required elements supported and deterministic validity checks passed."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Incident response",
+          "validity_issues": [],
+          "verdict": "adequate"
+        },
+        {
+          "citations": [],
+          "conflicts": [],
+          "control_id": "RS.CO-02",
+          "domain": "Respond",
+          "mappings": [],
+          "missing_elements": [
+            "notification exercise"
+          ],
+          "reasons": [
+            "No relevant indexed evidence retrieved."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Incident communications",
+          "validity_issues": [],
+          "verdict": "missing"
+        },
+        {
+          "citations": [
+            {
+              "chunk_id": "ev-8b5e26d95717-c0",
+              "evidence_id": "ev-8b5e26d95717",
+              "passage": "backup job log: daily backups succeeded."
+            }
+          ],
+          "conflicts": [],
+          "control_id": "RC.RP-01",
+          "domain": "Recover",
+          "mappings": [
+            {
+              "citations": [
+                {
+                  "chunk_id": "ev-8b5e26d95717-c0",
+                  "evidence_id": "ev-8b5e26d95717",
+                  "passage": "backup job log: daily backups succeeded."
+                }
+              ],
+              "element": "backup job log"
+            },
+            {
+              "citations": [],
+              "element": "restore test performed"
+            }
+          ],
+          "missing_elements": [
+            "restore test performed"
+          ],
+          "reasons": [
+            "Required elements lack affirmative evidence."
+          ],
+          "severity": "high",
+          "stale": false,
+          "title": "Backup and restoration",
+          "validity_issues": [],
+          "verdict": "partial"
+        },
+        {
+          "citations": [],
+          "conflicts": [],
+          "control_id": "RC.CO-03",
+          "domain": "Recover",
+          "mappings": [],
+          "missing_elements": [
+            "recovery communication plan"
+          ],
+          "reasons": [
+            "No relevant indexed evidence retrieved."
+          ],
+          "severity": "medium",
+          "stale": false,
+          "title": "Recovery communications",
+          "validity_issues": [],
+          "verdict": "missing"
+        }
+      ],
+      "framework_hash": "ccf32e580dff2b9ea7c177aecc95af15f488f0eeff099a703d7c69c7d32e070d",
+      "framework_id": "nist-csf-2-subset",
+      "framework_name": "NIST CSF 2.0-inspired synthetic subset",
+      "framework_version": "2.0",
+      "id": "run-80f86b974c29",
+      "model_mode": "offline",
+      "name": "Recorded synthetic assessment",
+      "scope": [
+        "Detect",
+        "Govern",
+        "Identify",
+        "Protect",
+        "Recover",
+        "Respond"
+      ],
+      "stale": false,
+      "status": "held_for_approval",
+      "total_controls": 20
+    },
+    "audit": {
+      "chain_valid": true,
+      "event_count": 79,
+      "status": "ok",
+      "events": [
+        {
+          "actor": "system",
+          "payload": {
+            "sha256": "ccf32e580dff2b9ea7c177aecc95af15f488f0eeff099a703d7c69c7d32e070d",
+            "synthetic": true
+          },
+          "prev_hash": "0000000000000000000000000000000000000000000000000000000000000000",
+          "run_id": "nist-csf-2-subset",
+          "seq": 1,
+          "step": "seed_framework",
+          "timestamp": "2026-12-28T21:51:38.528158+00:00",
+          "event_hash": "df18dfbe39f6a99a3ec51c2c1506081eb26657f4c62befb637d4f79b4def3d44"
+        },
+        {
+          "actor": "system",
+          "payload": {
+            "sha256": "d00048e0552560a305509eb4f559e026cf675853f4abfc017d8b07979b00ac24",
+            "synthetic": true
+          },
+          "prev_hash": "df18dfbe39f6a99a3ec51c2c1506081eb26657f4c62befb637d4f79b4def3d44",
+          "run_id": "northwind-v1",
+          "seq": 2,
+          "step": "seed_framework",
+          "timestamp": "2026-12-28T21:51:38.583482+00:00",
+          "event_hash": "635cb07c4896a53834e612bf742fc471d725d948d4d1df323541a5820eaa277f"
+        },
+        {
+          "actor": "system",
+          "payload": {
+            "sha256": "ebd3880539252721f19e1e9c0f6b324c42e4e688996c5bd7cfc38fce5a8b0514",
+            "synthetic": true
+          },
+          "prev_hash": "635cb07c4896a53834e612bf742fc471d725d948d4d1df323541a5820eaa277f",
+          "run_id": "northwind-v1-1",
+          "seq": 3,
+          "step": "seed_framework",
+          "timestamp": "2026-12-28T21:51:38.633227+00:00",
+          "event_hash": "9ad41db048dfa84f446c9c3b1d8b6f124646d4cacf184c1fc5d3d30dc22ce077"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {},
+          "prev_hash": "9ad41db048dfa84f446c9c3b1d8b6f124646d4cacf184c1fc5d3d30dc22ce077",
+          "run_id": "auth",
+          "seq": 4,
+          "step": "dev_role_switch",
+          "timestamp": "2026-12-28T21:51:38.688848+00:00",
+          "event_hash": "71215453a2eb80c030221fef082f7319fddb7912ba1ecf8c39b1b51a6791d9ac"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "framework_id": "nist-csf-2-subset",
+            "scope": [
+              "Detect",
+              "Govern",
+              "Identify",
+              "Protect",
+              "Recover",
+              "Respond"
+            ]
+          },
+          "prev_hash": "71215453a2eb80c030221fef082f7319fddb7912ba1ecf8c39b1b51a6791d9ac",
+          "run_id": "run-80f86b974c29",
+          "seq": 5,
+          "step": "create_assessment",
+          "timestamp": "2026-12-28T21:51:38.712317+00:00",
+          "event_hash": "dac30db761b2d9fba366ebc55bcd9b92cad1fa7b42659ae9a91f3f697f566323"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-cfab66a1b711",
+            "sha256": "f4fa7dcb04b295d5d125302f5895a1e37be6a1131dfdd678b9d62ab53ed6a0d2"
+          },
+          "prev_hash": "dac30db761b2d9fba366ebc55bcd9b92cad1fa7b42659ae9a91f3f697f566323",
+          "run_id": "run-80f86b974c29",
+          "seq": 6,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.725849+00:00",
+          "event_hash": "dc8582714c2c4e4c1973ba5fcf1556eb8183c7bf64732b3f38e028ff39bd6e2f"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-8e876fb91611",
+            "sha256": "425c8a0a0b6fd71cd951b50c0f4c28d85435f2c92074e2dc077f233b0dede639"
+          },
+          "prev_hash": "dc8582714c2c4e4c1973ba5fcf1556eb8183c7bf64732b3f38e028ff39bd6e2f",
+          "run_id": "run-80f86b974c29",
+          "seq": 7,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.727202+00:00",
+          "event_hash": "32e6ca4e8694233524cf46a007379ddc9d590de375c1251891ddd3f288287333"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-33e55b7d8239",
+            "sha256": "1546f9ce40d838bced5596bc086efb3fe312848a9ce839b16db10579ae041b32"
+          },
+          "prev_hash": "32e6ca4e8694233524cf46a007379ddc9d590de375c1251891ddd3f288287333",
+          "run_id": "run-80f86b974c29",
+          "seq": 8,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.728248+00:00",
+          "event_hash": "f892733657936601651f77df8efe3c84d06af95b3a1a2bdef697ff7a1e629245"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-e7f510d8c107",
+            "sha256": "fde111a7f6ca89220573ac0f771229c31a1c8e1fe36a7b2ebf3a9c0df6c1252a"
+          },
+          "prev_hash": "f892733657936601651f77df8efe3c84d06af95b3a1a2bdef697ff7a1e629245",
+          "run_id": "run-80f86b974c29",
+          "seq": 9,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.729052+00:00",
+          "event_hash": "79394b17805372cdaf1f03e9f59e163acd4eb553fd5d4fa3dab318f2798e0428"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-b04076e5e2e7",
+            "sha256": "49d1b0829af839324b143b7c76ab659558d01a76f96381552e664070991ff006"
+          },
+          "prev_hash": "79394b17805372cdaf1f03e9f59e163acd4eb553fd5d4fa3dab318f2798e0428",
+          "run_id": "run-80f86b974c29",
+          "seq": 10,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.730036+00:00",
+          "event_hash": "ac6480cdce53cb3439ca4ed256d90418c26cc1f2adf95cf1b12ec4196fe0a101"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-da8ec28fe69f",
+            "sha256": "f612137e051f74746534cb85d9e89dd0266326a28c71d0cb2ca687a3ca1f7f57"
+          },
+          "prev_hash": "ac6480cdce53cb3439ca4ed256d90418c26cc1f2adf95cf1b12ec4196fe0a101",
+          "run_id": "run-80f86b974c29",
+          "seq": 11,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.732141+00:00",
+          "event_hash": "7e5afc5a449196b7a7c353568f93ed77f856bbea0f4017367a8cf4a38de676a9"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-1b3629c6eca1",
+            "sha256": "a75126a6d5b2640cd2ca516596bdf9bc6e94c4cc1b608da91f4440c07ff55d97"
+          },
+          "prev_hash": "7e5afc5a449196b7a7c353568f93ed77f856bbea0f4017367a8cf4a38de676a9",
+          "run_id": "run-80f86b974c29",
+          "seq": 12,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.733376+00:00",
+          "event_hash": "d8cd90029a95b3492c9685dccc9becc13a20713bf9c7f22dae2253121f335193"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-5b29801de751",
+            "sha256": "8e3ef546e23d5b117416a91a0b23dd1e930855357ab31ddd753c8f4d55612c5a"
+          },
+          "prev_hash": "d8cd90029a95b3492c9685dccc9becc13a20713bf9c7f22dae2253121f335193",
+          "run_id": "run-80f86b974c29",
+          "seq": 13,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.735159+00:00",
+          "event_hash": "9e606eafc496cff0451e5bea9f94187ee511d381ce8f08039ed53dfa80aa51ce"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-80ab2f2707b4",
+            "sha256": "9acbbcaf83eedb0ea2689482249721c261c2cf79531b4da1ae22f51a9b22a91d"
+          },
+          "prev_hash": "9e606eafc496cff0451e5bea9f94187ee511d381ce8f08039ed53dfa80aa51ce",
+          "run_id": "run-80f86b974c29",
+          "seq": 14,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.736388+00:00",
+          "event_hash": "7834d6e2fa2bf83be1faabccb0c46437001f3a6d064f1cd1166e65151f5f955b"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-c339f88637c6",
+            "sha256": "c8eeb22684e9fb2639fae859de94e5ab0e5f2e990f3c964e36d41fca85ba433c"
+          },
+          "prev_hash": "7834d6e2fa2bf83be1faabccb0c46437001f3a6d064f1cd1166e65151f5f955b",
+          "run_id": "run-80f86b974c29",
+          "seq": 15,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.738391+00:00",
+          "event_hash": "5aad8d3e1b0d589242daab1f1bede19b76670fea47ed633fc10f4cf0e069175b"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-7aba9e6af4b1",
+            "sha256": "bd32e967854bcf3c549f424eaa387f24812ab3fd89b18345111668aeb5e10ac0"
+          },
+          "prev_hash": "5aad8d3e1b0d589242daab1f1bede19b76670fea47ed633fc10f4cf0e069175b",
+          "run_id": "run-80f86b974c29",
+          "seq": 16,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.740029+00:00",
+          "event_hash": "692221ecdfcde2f3cbf1a8153a5ccb89627e1a804dd113482a3403f2c7552aab"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-7d03f0dfed93",
+            "sha256": "d687510101650e1f48a40da9d8cdd4ee8cdd83b5baff7172ab15503c46998e80"
+          },
+          "prev_hash": "692221ecdfcde2f3cbf1a8153a5ccb89627e1a804dd113482a3403f2c7552aab",
+          "run_id": "run-80f86b974c29",
+          "seq": 17,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.742239+00:00",
+          "event_hash": "d8a8a78afe75c3025c9a212de240868bb812cc3d03d6dcd398aeedda2a07eca3"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-9da4addb7759",
+            "sha256": "e2720a148d189d46a6136fa13dfb7871a3cddf7b8459d981a50ec7fdfb90d8e7"
+          },
+          "prev_hash": "d8a8a78afe75c3025c9a212de240868bb812cc3d03d6dcd398aeedda2a07eca3",
+          "run_id": "run-80f86b974c29",
+          "seq": 18,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.744706+00:00",
+          "event_hash": "765cd4ad650d18ce385e2befb26c9bfc198d42c889866091e2bf4e89f837edd1"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-c1f6076742ec",
+            "sha256": "3e26f583813a77b575b9f5e4775e742551a62053427f10629eb47d70fede5058"
+          },
+          "prev_hash": "765cd4ad650d18ce385e2befb26c9bfc198d42c889866091e2bf4e89f837edd1",
+          "run_id": "run-80f86b974c29",
+          "seq": 19,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.748796+00:00",
+          "event_hash": "893f8b7956be22407a47299ae344a34abf6ebe68a3428d8f1ad86bd7fa726651"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-dd06062d19eb",
+            "sha256": "6cfcf53579b2ae707f0b542738d0c9d399a2f9808b3726a8bceb8abf45fca0d6"
+          },
+          "prev_hash": "893f8b7956be22407a47299ae344a34abf6ebe68a3428d8f1ad86bd7fa726651",
+          "run_id": "run-80f86b974c29",
+          "seq": 20,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.751762+00:00",
+          "event_hash": "8a788575dec983da248904337bbb794dbf617c0c0560774b6a7f0630a35ff7ae"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-70a53ea11e46",
+            "sha256": "e52c9d13752cfeebea25e25c3566638efa40f2c506b75c7223a7d46402c6f8d7"
+          },
+          "prev_hash": "8a788575dec983da248904337bbb794dbf617c0c0560774b6a7f0630a35ff7ae",
+          "run_id": "run-80f86b974c29",
+          "seq": 21,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.756756+00:00",
+          "event_hash": "88f9575c3bb34693520aaa2feb29e66ddfb98953da5d20b4593e30e28f15d06f"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-8b5e26d95717",
+            "sha256": "3467a4255d1b924c69cc45dd9ac97f23a4f047b3786544d477ab34f9dad4c479"
+          },
+          "prev_hash": "88f9575c3bb34693520aaa2feb29e66ddfb98953da5d20b4593e30e28f15d06f",
+          "run_id": "run-80f86b974c29",
+          "seq": 22,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.758939+00:00",
+          "event_hash": "20e7aa97b8834446db842399f653f4121caf244b255bc8ff29691b41403309af"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-46df0a0bd157",
+            "sha256": "8ccef1f8bd62085b6c24a44c7e4ffce16db06802e72f8e650a76bbcb8846cfa4"
+          },
+          "prev_hash": "20e7aa97b8834446db842399f653f4121caf244b255bc8ff29691b41403309af",
+          "run_id": "run-80f86b974c29",
+          "seq": 23,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.759800+00:00",
+          "event_hash": "bfd8d5899d6916d8bea7527cfd8252c498136495eabfd203ab2afb819fc78bb4"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-ab4251f03ce5",
+            "sha256": "58b1f2ac94694140d1c3fa5a25e09371e00da80089692960061f6e2cbee33913"
+          },
+          "prev_hash": "bfd8d5899d6916d8bea7527cfd8252c498136495eabfd203ab2afb819fc78bb4",
+          "run_id": "run-80f86b974c29",
+          "seq": 24,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.761343+00:00",
+          "event_hash": "7b73f7c581a736879c15e0f85ebe47821c2d736db5545da35defbf18f9af1a71"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-7e6890ddf853",
+            "sha256": "2eaae250cd21c0536dd31f55ab83833713a6a60b60e503f0326488c4fc7c1de7"
+          },
+          "prev_hash": "7b73f7c581a736879c15e0f85ebe47821c2d736db5545da35defbf18f9af1a71",
+          "run_id": "run-80f86b974c29",
+          "seq": 25,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.763180+00:00",
+          "event_hash": "a2b20b2d4e16d9957526fb82e102c5ec8d736ee07489b8aadf9de164d082d93e"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-593317b0ce60",
+            "sha256": "1b1a32b191accd2732bcc19b761326196a9fc99ee9913988a59c3111d1da27fe"
+          },
+          "prev_hash": "a2b20b2d4e16d9957526fb82e102c5ec8d736ee07489b8aadf9de164d082d93e",
+          "run_id": "run-80f86b974c29",
+          "seq": 26,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.765403+00:00",
+          "event_hash": "0601255896ffa1b44c88172c4acc55d2a80e34e72c892a4fd5f38cc7e19a813f"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-edab559a7752",
+            "sha256": "293852ea7221ce9b5e448836de8a451393f4a3d838bb693a49bfddbee52b30be"
+          },
+          "prev_hash": "0601255896ffa1b44c88172c4acc55d2a80e34e72c892a4fd5f38cc7e19a813f",
+          "run_id": "run-80f86b974c29",
+          "seq": 27,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.766865+00:00",
+          "event_hash": "76991d7212b32159d90c09d46c3def270a6d90e1fe310772d3ae7089ab271242"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-dc0c2c21a7f4",
+            "sha256": "aaf31d8c3571853c69cd2f3861706ae6915aa9704c4149dbc58b0f32ece0f28d"
+          },
+          "prev_hash": "76991d7212b32159d90c09d46c3def270a6d90e1fe310772d3ae7089ab271242",
+          "run_id": "run-80f86b974c29",
+          "seq": 28,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.767686+00:00",
+          "event_hash": "e3dadffe8862a2e8818917cc814145d5d69d56ba35e8929a9bc606f5e8d54bb7"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-9e54b5195709",
+            "sha256": "e0ad5b838f450477cc744534c00f24e8b43ef6bbd3fb140dc41fa9dff0576a80"
+          },
+          "prev_hash": "e3dadffe8862a2e8818917cc814145d5d69d56ba35e8929a9bc606f5e8d54bb7",
+          "run_id": "run-80f86b974c29",
+          "seq": 29,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.769704+00:00",
+          "event_hash": "df14c75b2647bbd2e7cb2a75ae80e95419c1ee9b6bd5763fac1e0efa02213951"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-7b6ba73a1ccf",
+            "sha256": "154b3ce9e1128017796b72e2400c3a0cba7853e9ee28279287c644c88996a422"
+          },
+          "prev_hash": "df14c75b2647bbd2e7cb2a75ae80e95419c1ee9b6bd5763fac1e0efa02213951",
+          "run_id": "run-80f86b974c29",
+          "seq": 30,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.771178+00:00",
+          "event_hash": "2f197a76eeeddbfaa7fa9c4cf7950ffce3cc5060b7cac647107181cf86a4a577"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {
+            "id": "ev-2c9f5bce6bc3",
+            "sha256": "6dcd9d4cab62fac73bc668669eb8147971147a845273b89219cef29100d09091"
+          },
+          "prev_hash": "2f197a76eeeddbfaa7fa9c4cf7950ffce3cc5060b7cac647107181cf86a4a577",
+          "run_id": "run-80f86b974c29",
+          "seq": 31,
+          "step": "upload",
+          "timestamp": "2026-12-28T21:51:38.772525+00:00",
+          "event_hash": "6ef11428222a1100409499b70fb919de44f1cabe52d66e8c4aa606e4c79073b1"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-cfab66a1b711",
+            "redactions": 0,
+            "sha256": "f4fa7dcb04b295d5d125302f5895a1e37be6a1131dfdd678b9d62ab53ed6a0d2"
+          },
+          "prev_hash": "6ef11428222a1100409499b70fb919de44f1cabe52d66e8c4aa606e4c79073b1",
+          "run_id": "run-80f86b974c29",
+          "seq": 32,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.786815+00:00",
+          "event_hash": "580e537cfd7ad03d264fea95bdedbf5a0bda3903aa6d3f7d44b0964e20ab97f1"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-8e876fb91611",
+            "redactions": 0,
+            "sha256": "425c8a0a0b6fd71cd951b50c0f4c28d85435f2c92074e2dc077f233b0dede639"
+          },
+          "prev_hash": "580e537cfd7ad03d264fea95bdedbf5a0bda3903aa6d3f7d44b0964e20ab97f1",
+          "run_id": "run-80f86b974c29",
+          "seq": 33,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.789741+00:00",
+          "event_hash": "2e54a9f384dad0d34d0e44063065b23204225b43ab596bf0eae6c847c9c29313"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-33e55b7d8239",
+            "redactions": 0,
+            "sha256": "1546f9ce40d838bced5596bc086efb3fe312848a9ce839b16db10579ae041b32"
+          },
+          "prev_hash": "2e54a9f384dad0d34d0e44063065b23204225b43ab596bf0eae6c847c9c29313",
+          "run_id": "run-80f86b974c29",
+          "seq": 34,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.795577+00:00",
+          "event_hash": "1bf9cd33f5b1ae4deb72c275285ee822b08a5b6784354a35c50f3420f84c4321"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-e7f510d8c107",
+            "redactions": 0,
+            "sha256": "fde111a7f6ca89220573ac0f771229c31a1c8e1fe36a7b2ebf3a9c0df6c1252a"
+          },
+          "prev_hash": "1bf9cd33f5b1ae4deb72c275285ee822b08a5b6784354a35c50f3420f84c4321",
+          "run_id": "run-80f86b974c29",
+          "seq": 35,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.803462+00:00",
+          "event_hash": "3355b6538bbba14f24250e20ef727faaa79f48d43d727940f852a55c1597620d"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-b04076e5e2e7",
+            "redactions": 0,
+            "sha256": "49d1b0829af839324b143b7c76ab659558d01a76f96381552e664070991ff006"
+          },
+          "prev_hash": "3355b6538bbba14f24250e20ef727faaa79f48d43d727940f852a55c1597620d",
+          "run_id": "run-80f86b974c29",
+          "seq": 36,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.821882+00:00",
+          "event_hash": "dfdeb309f4b8002d3c469ca127e8b10fbdea39b4d7c187a73342eaeb8f0ae057"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-da8ec28fe69f",
+            "redactions": 0,
+            "sha256": "f612137e051f74746534cb85d9e89dd0266326a28c71d0cb2ca687a3ca1f7f57"
+          },
+          "prev_hash": "dfdeb309f4b8002d3c469ca127e8b10fbdea39b4d7c187a73342eaeb8f0ae057",
+          "run_id": "run-80f86b974c29",
+          "seq": 37,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.838581+00:00",
+          "event_hash": "7c8235348c352777c744bd9d44488c865105deb630ca4308911755fc3de71444"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-1b3629c6eca1",
+            "redactions": 0,
+            "sha256": "a75126a6d5b2640cd2ca516596bdf9bc6e94c4cc1b608da91f4440c07ff55d97"
+          },
+          "prev_hash": "7c8235348c352777c744bd9d44488c865105deb630ca4308911755fc3de71444",
+          "run_id": "run-80f86b974c29",
+          "seq": 38,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.842877+00:00",
+          "event_hash": "56cbdfefc63620013d6471bb9b45cc6bf686259cc63bf1ef04b118a4953e9b68"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-5b29801de751",
+            "redactions": 0,
+            "sha256": "8e3ef546e23d5b117416a91a0b23dd1e930855357ab31ddd753c8f4d55612c5a"
+          },
+          "prev_hash": "56cbdfefc63620013d6471bb9b45cc6bf686259cc63bf1ef04b118a4953e9b68",
+          "run_id": "run-80f86b974c29",
+          "seq": 39,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.855045+00:00",
+          "event_hash": "56189e57c6bb6c17d203e535720e28496afa5749b397af2f7a1e44c261727d3b"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-80ab2f2707b4",
+            "redactions": 0,
+            "sha256": "9acbbcaf83eedb0ea2689482249721c261c2cf79531b4da1ae22f51a9b22a91d"
+          },
+          "prev_hash": "56189e57c6bb6c17d203e535720e28496afa5749b397af2f7a1e44c261727d3b",
+          "run_id": "run-80f86b974c29",
+          "seq": 40,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.866663+00:00",
+          "event_hash": "196cc0cd0a1084286d9e26bbea74ac65c9259623bbf2664b5e562b13ef281605"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-c339f88637c6",
+            "redactions": 0,
+            "sha256": "c8eeb22684e9fb2639fae859de94e5ab0e5f2e990f3c964e36d41fca85ba433c"
+          },
+          "prev_hash": "196cc0cd0a1084286d9e26bbea74ac65c9259623bbf2664b5e562b13ef281605",
+          "run_id": "run-80f86b974c29",
+          "seq": 41,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.868515+00:00",
+          "event_hash": "912d54854ef504d6f3c9bc72c96c3fd08ec75f7d0adb46944c9abd917a495eea"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-7aba9e6af4b1",
+            "redactions": 0,
+            "sha256": "bd32e967854bcf3c549f424eaa387f24812ab3fd89b18345111668aeb5e10ac0"
+          },
+          "prev_hash": "912d54854ef504d6f3c9bc72c96c3fd08ec75f7d0adb46944c9abd917a495eea",
+          "run_id": "run-80f86b974c29",
+          "seq": 42,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.872334+00:00",
+          "event_hash": "10894c5f03f661b81929330b1bdfffcb32f886d5bd0b3455db79ad2faf048521"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-7d03f0dfed93",
+            "redactions": 0,
+            "sha256": "d687510101650e1f48a40da9d8cdd4ee8cdd83b5baff7172ab15503c46998e80"
+          },
+          "prev_hash": "10894c5f03f661b81929330b1bdfffcb32f886d5bd0b3455db79ad2faf048521",
+          "run_id": "run-80f86b974c29",
+          "seq": 43,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.882416+00:00",
+          "event_hash": "0124fc74f8839fd95df6b56c81a8276e2202733a1719bd0b64e332213602983e"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-9da4addb7759",
+            "redactions": 0,
+            "sha256": "e2720a148d189d46a6136fa13dfb7871a3cddf7b8459d981a50ec7fdfb90d8e7"
+          },
+          "prev_hash": "0124fc74f8839fd95df6b56c81a8276e2202733a1719bd0b64e332213602983e",
+          "run_id": "run-80f86b974c29",
+          "seq": 44,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.884810+00:00",
+          "event_hash": "d868842c5ca50e9a925611a721e4362b4071832f5e807c5ccdc10a652cc95c78"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-c1f6076742ec",
+            "redactions": 0,
+            "sha256": "3e26f583813a77b575b9f5e4775e742551a62053427f10629eb47d70fede5058"
+          },
+          "prev_hash": "d868842c5ca50e9a925611a721e4362b4071832f5e807c5ccdc10a652cc95c78",
+          "run_id": "run-80f86b974c29",
+          "seq": 45,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.886866+00:00",
+          "event_hash": "c765fb80c8bc69809dbcc13fcc16c06549a4afc7421004c539f1c91ac1e168f4"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-dd06062d19eb",
+            "redactions": 0,
+            "sha256": "6cfcf53579b2ae707f0b542738d0c9d399a2f9808b3726a8bceb8abf45fca0d6"
+          },
+          "prev_hash": "c765fb80c8bc69809dbcc13fcc16c06549a4afc7421004c539f1c91ac1e168f4",
+          "run_id": "run-80f86b974c29",
+          "seq": 46,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.888761+00:00",
+          "event_hash": "f880210621e838c7b81fccc27e906b5262ddbba0650127e4aea14b3f1b458c62"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-70a53ea11e46",
+            "redactions": 0,
+            "sha256": "e52c9d13752cfeebea25e25c3566638efa40f2c506b75c7223a7d46402c6f8d7"
+          },
+          "prev_hash": "f880210621e838c7b81fccc27e906b5262ddbba0650127e4aea14b3f1b458c62",
+          "run_id": "run-80f86b974c29",
+          "seq": 47,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.890599+00:00",
+          "event_hash": "642b2dbd0e0a3677ac31589226fe97523a8d46e450357dcaf23eff984c4f9f71"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-8b5e26d95717",
+            "redactions": 0,
+            "sha256": "3467a4255d1b924c69cc45dd9ac97f23a4f047b3786544d477ab34f9dad4c479"
+          },
+          "prev_hash": "642b2dbd0e0a3677ac31589226fe97523a8d46e450357dcaf23eff984c4f9f71",
+          "run_id": "run-80f86b974c29",
+          "seq": 48,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.895114+00:00",
+          "event_hash": "b5fb0d6ffcdc61a3c97f5695d0cd07977ece0d8516d8f45fa2c9c6d8f208eabb"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-46df0a0bd157",
+            "redactions": 0,
+            "sha256": "8ccef1f8bd62085b6c24a44c7e4ffce16db06802e72f8e650a76bbcb8846cfa4"
+          },
+          "prev_hash": "b5fb0d6ffcdc61a3c97f5695d0cd07977ece0d8516d8f45fa2c9c6d8f208eabb",
+          "run_id": "run-80f86b974c29",
+          "seq": 49,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.896824+00:00",
+          "event_hash": "dde7539c0d6308b99d2f768e452ae1ac231305bf37b54746725274292d191935"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-ab4251f03ce5",
+            "redactions": 0,
+            "sha256": "58b1f2ac94694140d1c3fa5a25e09371e00da80089692960061f6e2cbee33913"
+          },
+          "prev_hash": "dde7539c0d6308b99d2f768e452ae1ac231305bf37b54746725274292d191935",
+          "run_id": "run-80f86b974c29",
+          "seq": 50,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.898550+00:00",
+          "event_hash": "ba6a2da68c573d2459d695cc7f4d7eac068f94dda3f768b89092f7675717922a"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-7e6890ddf853",
+            "redactions": 0,
+            "sha256": "2eaae250cd21c0536dd31f55ab83833713a6a60b60e503f0326488c4fc7c1de7"
+          },
+          "prev_hash": "ba6a2da68c573d2459d695cc7f4d7eac068f94dda3f768b89092f7675717922a",
+          "run_id": "run-80f86b974c29",
+          "seq": 51,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.900353+00:00",
+          "event_hash": "ab924d2ae146d9bdf11610b152c490fbc9fbfda3c3f39ee7bc54f0097f3220e5"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-593317b0ce60",
+            "redactions": 0,
+            "sha256": "1b1a32b191accd2732bcc19b761326196a9fc99ee9913988a59c3111d1da27fe"
+          },
+          "prev_hash": "ab924d2ae146d9bdf11610b152c490fbc9fbfda3c3f39ee7bc54f0097f3220e5",
+          "run_id": "run-80f86b974c29",
+          "seq": 52,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.901926+00:00",
+          "event_hash": "981c8a2458a4cded4aa4ca9b7197ef4b5737a126a0181689de8c6e4fc8f5999e"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-edab559a7752",
+            "redactions": 0,
+            "sha256": "293852ea7221ce9b5e448836de8a451393f4a3d838bb693a49bfddbee52b30be"
+          },
+          "prev_hash": "981c8a2458a4cded4aa4ca9b7197ef4b5737a126a0181689de8c6e4fc8f5999e",
+          "run_id": "run-80f86b974c29",
+          "seq": 53,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.904246+00:00",
+          "event_hash": "0410ef53bc996e5ab4232f40386a20c6bb4120c6ecb10d577b578ddafe06147f"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-dc0c2c21a7f4",
+            "redactions": 0,
+            "sha256": "aaf31d8c3571853c69cd2f3861706ae6915aa9704c4149dbc58b0f32ece0f28d"
+          },
+          "prev_hash": "0410ef53bc996e5ab4232f40386a20c6bb4120c6ecb10d577b578ddafe06147f",
+          "run_id": "run-80f86b974c29",
+          "seq": 54,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.906022+00:00",
+          "event_hash": "9d8fb84ef5225904fb507aab491d496b9651b73ab06112100c64ad47b806652f"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-9e54b5195709",
+            "redactions": 0,
+            "sha256": "e0ad5b838f450477cc744534c00f24e8b43ef6bbd3fb140dc41fa9dff0576a80"
+          },
+          "prev_hash": "9d8fb84ef5225904fb507aab491d496b9651b73ab06112100c64ad47b806652f",
+          "run_id": "run-80f86b974c29",
+          "seq": 55,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.908001+00:00",
+          "event_hash": "f2db23624e3d44f99ff156499ca69a2acdb2c5eb2c825c01363385280a95a642"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-7b6ba73a1ccf",
+            "redactions": 0,
+            "sha256": "154b3ce9e1128017796b72e2400c3a0cba7853e9ee28279287c644c88996a422"
+          },
+          "prev_hash": "f2db23624e3d44f99ff156499ca69a2acdb2c5eb2c825c01363385280a95a642",
+          "run_id": "run-80f86b974c29",
+          "seq": 56,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.910266+00:00",
+          "event_hash": "6532a31ace6724bedd4b5de34e92fe8e994392868a5d605b46c452aa8d2ca105"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "id": "ev-2c9f5bce6bc3",
+            "redactions": 2,
+            "sha256": "6dcd9d4cab62fac73bc668669eb8147971147a845273b89219cef29100d09091"
+          },
+          "prev_hash": "6532a31ace6724bedd4b5de34e92fe8e994392868a5d605b46c452aa8d2ca105",
+          "run_id": "run-80f86b974c29",
+          "seq": 57,
+          "step": "indexed",
+          "timestamp": "2026-12-28T21:51:38.911700+00:00",
+          "event_hash": "4bad7156a68f8b6fa5ff4e3eb95c26511f86aa39de85ad2adbad056b229a0572"
+        },
+        {
+          "actor": "Contributor",
+          "payload": {},
+          "prev_hash": "4bad7156a68f8b6fa5ff4e3eb95c26511f86aa39de85ad2adbad056b229a0572",
+          "run_id": "run-80f86b974c29",
+          "seq": 58,
+          "step": "queue_assessment",
+          "timestamp": "2026-12-28T21:51:38.922037+00:00",
+          "event_hash": "716108f7b8676d37e031dd00525918f4a9358797c0d604c52f8dcd61d7dcc079"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "GV.OC-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "716108f7b8676d37e031dd00525918f4a9358797c0d604c52f8dcd61d7dcc079",
+          "run_id": "run-80f86b974c29",
+          "seq": 59,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.927749+00:00",
+          "event_hash": "229600a0245274f1e4eb9a178f28d738d5933f053cf9b6d15b7e454a273a8bc9"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "GV.RR-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "partial"
+          },
+          "prev_hash": "229600a0245274f1e4eb9a178f28d738d5933f053cf9b6d15b7e454a273a8bc9",
+          "run_id": "run-80f86b974c29",
+          "seq": 60,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.931457+00:00",
+          "event_hash": "0f9cbf96abaec1fb6d08f3db2a480de6230e656567235a0bb2ebf9954dffa6c8"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "GV.PO-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "partial"
+          },
+          "prev_hash": "0f9cbf96abaec1fb6d08f3db2a480de6230e656567235a0bb2ebf9954dffa6c8",
+          "run_id": "run-80f86b974c29",
+          "seq": 61,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.934615+00:00",
+          "event_hash": "69f1a41962da78340a405f458f38d65c2e1b849afef1f5726927d136930e9af9"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "GV.SC-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "69f1a41962da78340a405f458f38d65c2e1b849afef1f5726927d136930e9af9",
+          "run_id": "run-80f86b974c29",
+          "seq": 62,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.938141+00:00",
+          "event_hash": "6ab52210a35c4e87e2c2a90cea4b1ebf9ba2bf65080b215c773b004cf6eca64b"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "ID.AM-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "6ab52210a35c4e87e2c2a90cea4b1ebf9ba2bf65080b215c773b004cf6eca64b",
+          "run_id": "run-80f86b974c29",
+          "seq": 63,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.946308+00:00",
+          "event_hash": "f61967fe364725611ccca8f58892f91473087b137cf3371af43d33bba2a1321b"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "ID.RA-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "f61967fe364725611ccca8f58892f91473087b137cf3371af43d33bba2a1321b",
+          "run_id": "run-80f86b974c29",
+          "seq": 64,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.952631+00:00",
+          "event_hash": "ceaaa2dcffe289ff7f5d00d13fbeef5231ceeb9071e1c1818c32790fb576e0e8"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "ID.IM-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "ceaaa2dcffe289ff7f5d00d13fbeef5231ceeb9071e1c1818c32790fb576e0e8",
+          "run_id": "run-80f86b974c29",
+          "seq": 65,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.956140+00:00",
+          "event_hash": "5ac9a8460d7c4ddfaf364fcfa6ab3d7e62c889d4ff6cfc3348d91fe97a4278de"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "PR.AA-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "5ac9a8460d7c4ddfaf364fcfa6ab3d7e62c889d4ff6cfc3348d91fe97a4278de",
+          "run_id": "run-80f86b974c29",
+          "seq": 66,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.959202+00:00",
+          "event_hash": "6929204723e307f3d3eb97a9844d76fbdf7a6ac46f5c92e9148bbac48fbcfc3a"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "PR.AA-03",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "partial"
+          },
+          "prev_hash": "6929204723e307f3d3eb97a9844d76fbdf7a6ac46f5c92e9148bbac48fbcfc3a",
+          "run_id": "run-80f86b974c29",
+          "seq": 67,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.964074+00:00",
+          "event_hash": "a00c479dac85ca89303f7700e01d1fadda5c594c774798fa9fe042d8b0b4e778"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "PR.AA-05",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "partial"
+          },
+          "prev_hash": "a00c479dac85ca89303f7700e01d1fadda5c594c774798fa9fe042d8b0b4e778",
+          "run_id": "run-80f86b974c29",
+          "seq": 68,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.966656+00:00",
+          "event_hash": "6b91cf42bd618cb6cddd4781d1e948630399d499edd2b47a50d21d27eb98edd2"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "PR.AT-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "6b91cf42bd618cb6cddd4781d1e948630399d499edd2b47a50d21d27eb98edd2",
+          "run_id": "run-80f86b974c29",
+          "seq": 69,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.969546+00:00",
+          "event_hash": "bc28607e342475099103ed3c072d7185878c82411e4acdf1256e8d4f365c9e61"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "PR.DS-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "bc28607e342475099103ed3c072d7185878c82411e4acdf1256e8d4f365c9e61",
+          "run_id": "run-80f86b974c29",
+          "seq": 70,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.971906+00:00",
+          "event_hash": "60b336b2b3e80f175b923998453dfb406a1e9e26f74f9d2824cae6a76d5d70f1"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "PR.PS-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "60b336b2b3e80f175b923998453dfb406a1e9e26f74f9d2824cae6a76d5d70f1",
+          "run_id": "run-80f86b974c29",
+          "seq": 71,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.974782+00:00",
+          "event_hash": "38db6c06f50e423ec80b25c9f595f72571c19bc654e425a935d510db58985e9e"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "DE.CM-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "38db6c06f50e423ec80b25c9f595f72571c19bc654e425a935d510db58985e9e",
+          "run_id": "run-80f86b974c29",
+          "seq": 72,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.976521+00:00",
+          "event_hash": "afd0a25b29b5a1640960f96f79705b357a8def2fc682cdcc59f18341cd42c41e"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "DE.CM-09",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "missing"
+          },
+          "prev_hash": "afd0a25b29b5a1640960f96f79705b357a8def2fc682cdcc59f18341cd42c41e",
+          "run_id": "run-80f86b974c29",
+          "seq": 73,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.978779+00:00",
+          "event_hash": "6e45ce21dd4c4297abad23ab4182cc6e346c1c242d3219dda624be3cbc8c3c51"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "DE.AE-02",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "6e45ce21dd4c4297abad23ab4182cc6e346c1c242d3219dda624be3cbc8c3c51",
+          "run_id": "run-80f86b974c29",
+          "seq": 74,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.981605+00:00",
+          "event_hash": "94d1f868fa9228e17a314b86095665fa4a3f5916c77942c1a9ba9e58f8321707"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "RS.MA-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "adequate"
+          },
+          "prev_hash": "94d1f868fa9228e17a314b86095665fa4a3f5916c77942c1a9ba9e58f8321707",
+          "run_id": "run-80f86b974c29",
+          "seq": 75,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.984816+00:00",
+          "event_hash": "e743247a7962c58eba831048dc70205d18731a5183e6614f8ac0e92d328174b0"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "RS.CO-02",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "missing"
+          },
+          "prev_hash": "e743247a7962c58eba831048dc70205d18731a5183e6614f8ac0e92d328174b0",
+          "run_id": "run-80f86b974c29",
+          "seq": 76,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.988479+00:00",
+          "event_hash": "e0b5e442aafbe53dfc1ba05c4df58bade0c9aa14d1b6b93df439231106c47611"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "RC.RP-01",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "partial"
+          },
+          "prev_hash": "e0b5e442aafbe53dfc1ba05c4df58bade0c9aa14d1b6b93df439231106c47611",
+          "run_id": "run-80f86b974c29",
+          "seq": 77,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.991001+00:00",
+          "event_hash": "68abc5c29647c53a33a0046ffc697fe71443bcb00424df9aae9faa61bba1058a"
+        },
+        {
+          "actor": "offline_evaluator",
+          "payload": {
+            "control_id": "RC.CO-03",
+            "mode": "offline",
+            "reserved_tokens": 0,
+            "retrieval_limit": 8,
+            "verdict": "missing"
+          },
+          "prev_hash": "68abc5c29647c53a33a0046ffc697fe71443bcb00424df9aae9faa61bba1058a",
+          "run_id": "run-80f86b974c29",
+          "seq": 78,
+          "step": "assess_control",
+          "timestamp": "2026-12-28T21:51:38.993773+00:00",
+          "event_hash": "b811e2cff8a45627247701c7bce0ca7deee804feec014834296aef5cae8858db"
+        },
+        {
+          "actor": "worker",
+          "payload": {
+            "findings_hash": "3052f864a3c843ffe75c63e08c086eb12d7fcb2961765102c365b3437086bf91",
+            "mode": "offline"
+          },
+          "prev_hash": "b811e2cff8a45627247701c7bce0ca7deee804feec014834296aef5cae8858db",
+          "run_id": "run-80f86b974c29",
+          "seq": 79,
+          "step": "assessment_completed",
+          "timestamp": "2026-12-28T21:51:38.995252+00:00",
+          "event_hash": "232e793d0cb5a31c4d3fa02edbbd7fa39b1bfe06e83e91235c6b9a4c7584fae8"
+        }
+      ]
+    },
+    "source_manifest": [
+      {
+        "filename": "private-example.md",
+        "sha256": "6dcd9d4cab62fac73bc668669eb8147971147a845273b89219cef29100d09091"
+      },
+      {
+        "filename": "asset-register-part-8.md",
+        "sha256": "154b3ce9e1128017796b72e2400c3a0cba7853e9ee28279287c644c88996a422"
+      },
+      {
+        "filename": "asset-register-part-7.md",
+        "sha256": "e0ad5b838f450477cc744534c00f24e8b43ef6bbd3fb140dc41fa9dff0576a80"
+      },
+      {
+        "filename": "asset-register-part-6.md",
+        "sha256": "aaf31d8c3571853c69cd2f3861706ae6915aa9704c4149dbc58b0f32ece0f28d"
+      },
+      {
+        "filename": "asset-register-part-5.md",
+        "sha256": "293852ea7221ce9b5e448836de8a451393f4a3d838bb693a49bfddbee52b30be"
+      },
+      {
+        "filename": "asset-register-part-4.md",
+        "sha256": "1b1a32b191accd2732bcc19b761326196a9fc99ee9913988a59c3111d1da27fe"
+      },
+      {
+        "filename": "asset-register-part-3.md",
+        "sha256": "2eaae250cd21c0536dd31f55ab83833713a6a60b60e503f0326488c4fc7c1de7"
+      },
+      {
+        "filename": "asset-register-part-2.md",
+        "sha256": "58b1f2ac94694140d1c3fa5a25e09371e00da80089692960061f6e2cbee33913"
+      },
+      {
+        "filename": "asset-register-part-1.md",
+        "sha256": "8ccef1f8bd62085b6c24a44c7e4ffce16db06802e72f8e650a76bbcb8846cfa4"
+      },
+      {
+        "filename": "backup-jobs.pdf",
+        "sha256": "3467a4255d1b924c69cc45dd9ac97f23a4f047b3786544d477ab34f9dad4c479"
+      },
+      {
+        "filename": "q2-access-review.csv",
+        "sha256": "e52c9d13752cfeebea25e25c3566638efa40f2c506b75c7223a7d46402c6f8d7"
+      },
+      {
+        "filename": "auth-config.json",
+        "sha256": "6cfcf53579b2ae707f0b542738d0c9d399a2f9808b3726a8bceb8abf45fca0d6"
+      },
+      {
+        "filename": "access-policy.md",
+        "sha256": "3e26f583813a77b575b9f5e4775e742551a62053427f10629eb47d70fede5058"
+      },
+      {
+        "filename": "roles.md",
+        "sha256": "e2720a148d189d46a6136fa13dfb7871a3cddf7b8459d981a50ec7fdfb90d8e7"
+      },
+      {
+        "filename": "evidence-17.docx",
+        "sha256": "d687510101650e1f48a40da9d8cdd4ee8cdd83b5baff7172ab15503c46998e80"
+      },
+      {
+        "filename": "evidence-16.pdf",
+        "sha256": "bd32e967854bcf3c549f424eaa387f24812ab3fd89b18345111668aeb5e10ac0"
+      },
+      {
+        "filename": "evidence-14.md",
+        "sha256": "c8eeb22684e9fb2639fae859de94e5ab0e5f2e990f3c964e36d41fca85ba433c"
+      },
+      {
+        "filename": "evidence-13.xlsx",
+        "sha256": "9acbbcaf83eedb0ea2689482249721c261c2cf79531b4da1ae22f51a9b22a91d"
+      },
+      {
+        "filename": "evidence-12.docx",
+        "sha256": "8e3ef546e23d5b117416a91a0b23dd1e930855357ab31ddd753c8f4d55612c5a"
+      },
+      {
+        "filename": "evidence-11.pdf",
+        "sha256": "a75126a6d5b2640cd2ca516596bdf9bc6e94c4cc1b608da91f4440c07ff55d97"
+      },
+      {
+        "filename": "evidence-08.xlsx",
+        "sha256": "f612137e051f74746534cb85d9e89dd0266326a28c71d0cb2ca687a3ca1f7f57"
+      },
+      {
+        "filename": "evidence-07.docx",
+        "sha256": "49d1b0829af839324b143b7c76ab659558d01a76f96381552e664070991ff006"
+      },
+      {
+        "filename": "evidence-06.pdf",
+        "sha256": "fde111a7f6ca89220573ac0f771229c31a1c8e1fe36a7b2ebf3a9c0df6c1252a"
+      },
+      {
+        "filename": "evidence-05.csv",
+        "sha256": "1546f9ce40d838bced5596bc086efb3fe312848a9ce839b16db10579ae041b32"
+      },
+      {
+        "filename": "evidence-04.md",
+        "sha256": "425c8a0a0b6fd71cd951b50c0f4c28d85435f2c92074e2dc077f233b0dede639"
+      },
+      {
+        "filename": "evidence-01.pdf",
+        "sha256": "f4fa7dcb04b295d5d125302f5895a1e37be6a1131dfdd678b9d62ab53ed6a0d2"
+      }
+    ],
+    "expected": {
+      "GV.OC-01": "adequate",
+      "GV.RR-01": "partial",
+      "GV.PO-01": "partial",
+      "GV.SC-01": "adequate",
+      "ID.AM-01": "adequate",
+      "ID.RA-01": "adequate",
+      "ID.IM-01": "adequate",
+      "PR.AA-01": "adequate",
+      "PR.AA-03": "partial",
+      "PR.AA-05": "partial",
+      "PR.AT-01": "adequate",
+      "PR.DS-01": "adequate",
+      "PR.PS-01": "adequate",
+      "DE.CM-01": "adequate",
+      "DE.CM-09": "missing",
+      "DE.AE-02": "adequate",
+      "RS.MA-01": "adequate",
+      "RS.CO-02": "missing",
+      "RC.RP-01": "partial",
+      "RC.CO-03": "missing"
+    },
+    "actual": {
+      "GV.OC-01": "adequate",
+      "GV.RR-01": "partial",
+      "GV.PO-01": "partial",
+      "GV.SC-01": "adequate",
+      "ID.AM-01": "adequate",
+      "ID.RA-01": "adequate",
+      "ID.IM-01": "adequate",
+      "PR.AA-01": "adequate",
+      "PR.AA-03": "partial",
+      "PR.AA-05": "partial",
+      "PR.AT-01": "adequate",
+      "PR.DS-01": "adequate",
+      "PR.PS-01": "adequate",
+      "DE.CM-01": "adequate",
+      "DE.CM-09": "missing",
+      "DE.AE-02": "adequate",
+      "RS.MA-01": "adequate",
+      "RS.CO-02": "missing",
+      "RC.RP-01": "partial",
+      "RC.CO-03": "missing"
+    },
+    "matches": 20,
+    "total": 20
+  }
+}

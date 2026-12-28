@@ -1,0 +1,16 @@
+name: compliance-evidence-compiler
+metadata:
+  phase: phase-1-local-first
+  cloud_deployed: false
+services:
+  api:
+    project: .
+    language: python
+    host: containerapp
+    docker:
+      path: Dockerfile.api
+      context: .
+hooks:
+  preprovision:
+    shell: sh
+    run: 'echo "Azure provisioning disabled: explicit Phase 2 approval and infrastructure required." >&2; exit 1'

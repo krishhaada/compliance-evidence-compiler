@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "nist-csf-2-subset",
+    "name": "NIST CSF 2.0-inspired synthetic subset",
+    "version": "2.0",
+    "status": "published",
+    "controls": [
+      {
+        "control_id": "GV.OC-01",
+        "title": "Organizational context",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "business context",
+            "source": {
+              "page": 1,
+              "quote": "Element: business context"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: GV.OC-01 | Organizational context"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "low"
+      },
+      {
+        "control_id": "GV.RR-01",
+        "title": "Security accountability",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "owner assigned",
+            "source": {
+              "page": 2,
+              "quote": "Element: owner assigned"
+            }
+          }
+        ],
+        "source": {
+          "page": 2,
+          "quote": "Control: GV.RR-01 | Security accountability"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "GV.PO-01",
+        "title": "Policy approval",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "approved security policy",
+            "source": {
+              "page": 3,
+              "quote": "Element: approved security policy"
+            }
+          }
+        ],
+        "source": {
+          "page": 3,
+          "quote": "Control: GV.PO-01 | Policy approval"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "GV.SC-01",
+        "title": "Supplier risk oversight",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "supplier risk register",
+            "source": {
+              "page": 4,
+              "quote": "Element: supplier risk register"
+            }
+          }
+        ],
+        "source": {
+          "page": 4,
+          "quote": "Control: GV.SC-01 | Supplier risk oversight"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "ID.AM-01",
+        "title": "Asset inventory",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "asset inventory",
+            "source": {
+              "page": 5,
+              "quote": "Element: asset inventory"
+            }
+          }
+        ],
+        "source": {
+          "page": 5,
+          "quote": "Control: ID.AM-01 | Asset inventory"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "ID.RA-01",
+        "title": "Risk assessment",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "risk assessment register",
+            "source": {
+              "page": 6,
+              "quote": "Element: risk assessment register"
+            }
+          }
+        ],
+        "source": {
+          "page": 6,
+          "quote": "Control: ID.RA-01 | Risk assessment"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "ID.IM-01",
+        "title": "Improvement tracking",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "improvement register",
+            "source": {
+              "page": 7,
+              "quote": "Element: improvement register"
+            }
+          }
+        ],
+        "source": {
+          "page": 7,
+          "quote": "Control: ID.IM-01 | Improvement tracking"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "PR.AA-01",
+        "title": "Identity administration",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "identity lifecycle log",
+            "source": {
+              "page": 8,
+              "quote": "Element: identity lifecycle log"
+            }
+          }
+        ],
+        "source": {
+          "page": 8,
+          "quote": "Control: PR.AA-01 | Identity administration"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "PR.AA-03",
+        "title": "Authentication configuration",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "password policy",
+            "source": {
+              "page": 9,
+              "quote": "Element: password policy"
+            }
+          },
+          {
+            "text": "authentication configuration",
+            "source": {
+              "page": 9,
+              "quote": "Element: authentication configuration"
+            }
+          }
+        ],
+        "source": {
+          "page": 9,
+          "quote": "Control: PR.AA-03 | Authentication configuration"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "PR.AA-05",
+        "title": "Access review",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "access review log",
+            "source": {
+              "page": 10,
+              "quote": "Element: access review log"
+            }
+          },
+          {
+            "text": "review signoff",
+            "source": {
+              "page": 10,
+              "quote": "Element: review signoff"
+            }
+          }
+        ],
+        "source": {
+          "page": 10,
+          "quote": "Control: PR.AA-05 | Access review"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "PR.AT-01",
+        "title": "Awareness training",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "training attendance",
+            "source": {
+              "page": 11,
+              "quote": "Element: training attendance"
+            }
+          }
+        ],
+        "source": {
+          "page": 11,
+          "quote": "Control: PR.AT-01 | Awareness training"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "PR.DS-01",
+        "title": "Data protection",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "encryption configuration",
+            "source": {
+              "page": 12,
+              "quote": "Element: encryption configuration"
+            }
+          }
+        ],
+        "source": {
+          "page": 12,
+          "quote": "Control: PR.DS-01 | Data protection"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "PR.PS-01",
+        "title": "Configuration management",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "configuration baseline",
+            "source": {
+              "page": 13,
+              "quote": "Element: configuration baseline"
+            }
+          }
+        ],
+        "source": {
+          "page": 13,
+          "quote": "Control: PR.PS-01 | Configuration management"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "DE.CM-01",
+        "title": "Network monitoring",
+        "domain": "Detect",
+        "required_elements": [
+          {
+            "text": "network monitoring log",
+            "source": {
+              "page": 14,
+              "quote": "Element: network monitoring log"
+            }
+          }
+        ],
+        "source": {
+          "page": 14,
+          "quote": "Control: DE.CM-01 | Network monitoring"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "DE.CM-09",
+        "title": "Supplier telemetry",
+        "domain": "Detect",
+        "required_elements": [
+          {
+            "text": "telemetry feed",
+            "source": {
+              "page": 15,
+              "quote": "Element: telemetry feed"
+            }
+          }
+        ],
+        "source": {
+          "page": 15,
+          "quote": "Control: DE.CM-09 | Supplier telemetry"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "DE.AE-02",
+        "title": "Event analysis",
+        "domain": "Detect",
+        "required_elements": [
+          {
+            "text": "event analysis record",
+            "source": {
+              "page": 16,
+              "quote": "Element: event analysis record"
+            }
+          }
+        ],
+        "source": {
+          "page": 16,
+          "quote": "Control: DE.AE-02 | Event analysis"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "RS.MA-01",
+        "title": "Incident response",
+        "domain": "Respond",
+        "required_elements": [
+          {
+            "text": "incident response plan",
+            "source": {
+              "page": 17,
+              "quote": "Element: incident response plan"
+            }
+          }
+        ],
+        "source": {
+          "page": 17,
+          "quote": "Control: RS.MA-01 | Incident response"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "RS.CO-02",
+        "title": "Incident communications",
+        "domain": "Respond",
+        "required_elements": [
+          {
+            "text": "notification exercise",
+            "source": {
+              "page": 18,
+              "quote": "Element: notification exercise"
+            }
+          }
+        ],
+        "source": {
+          "page": 18,
+          "quote": "Control: RS.CO-02 | Incident communications"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "RC.RP-01",
+        "title": "Backup and restoration",
+        "domain": "Recover",
+        "required_elements": [
+          {
+            "text": "backup job log",
+            "source": {
+              "page": 19,
+              "quote": "Element: backup job log"
+            }
+          },
+          {
+            "text": "restore test performed",
+            "source": {
+              "page": 19,
+              "quote": "Element: restore test performed"
+            }
+          }
+        ],
+        "source": {
+          "page": 19,
+          "quote": "Control: RC.RP-01 | Backup and restoration"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "RC.CO-03",
+        "title": "Recovery communications",
+        "domain": "Recover",
+        "required_elements": [
+          {
+            "text": "recovery communication plan",
+            "source": {
+              "page": 20,
+              "quote": "Element: recovery communication plan"
+            }
+          }
+        ],
+        "source": {
+          "page": 20,
+          "quote": "Control: RC.CO-03 | Recovery communications"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      }
+    ],
+    "uncertainties": [],
+    "filename": "nist-csf-2-subset.pdf",
+    "synthetic": true
+  },
+  {
+    "id": "northwind-v1",
+    "name": "Northwind Internal Controls (synthetic)",
+    "version": "1.0",
+    "status": "published",
+    "controls": [
+      {
+        "control_id": "NW-01",
+        "title": "Organizational context",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "business context",
+            "source": {
+              "page": 1,
+              "quote": "Element: business context"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-01 | Organizational context"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "low"
+      },
+      {
+        "control_id": "NW-02",
+        "title": "Security accountability",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "owner assigned",
+            "source": {
+              "page": 1,
+              "quote": "Element: owner assigned"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-02 | Security accountability"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-03",
+        "title": "Policy approval",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "approved security policy",
+            "source": {
+              "page": 1,
+              "quote": "Element: approved security policy"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-03 | Policy approval"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-04",
+        "title": "Supplier risk oversight",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "supplier risk register",
+            "source": {
+              "page": 1,
+              "quote": "Element: supplier risk register"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-04 | Supplier risk oversight"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "NW-05",
+        "title": "Asset inventory",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "asset inventory",
+            "source": {
+              "page": 1,
+              "quote": "Element: asset inventory"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-05 | Asset inventory"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-06",
+        "title": "Risk assessment",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "risk assessment register",
+            "source": {
+              "page": 1,
+              "quote": "Element: risk assessment register"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-06 | Risk assessment"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-07",
+        "title": "Improvement tracking",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "improvement register",
+            "source": {
+              "page": 1,
+              "quote": "Element: improvement register"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-07 | Improvement tracking"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "NW-08",
+        "title": "Identity administration",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "identity lifecycle log",
+            "source": {
+              "page": 1,
+              "quote": "Element: identity lifecycle log"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-08 | Identity administration"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-09",
+        "title": "Authentication configuration",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "password policy",
+            "source": {
+              "page": 1,
+              "quote": "Element: password policy"
+            }
+          },
+          {
+            "text": "authentication configuration",
+            "source": {
+              "page": 1,
+              "quote": "Element: authentication configuration"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-09 | Authentication configuration"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-10",
+        "title": "Access review",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "access review log",
+            "source": {
+              "page": 1,
+              "quote": "Element: access review log"
+            }
+          },
+          {
+            "text": "review signoff",
+            "source": {
+              "page": 1,
+              "quote": "Element: review signoff"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-10 | Access review"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      }
+    ],
+    "uncertainties": [],
+    "filename": "northwind-v1.docx",
+    "synthetic": true
+  },
+  {
+    "id": "northwind-v1-1",
+    "name": "Northwind Internal Controls (synthetic)",
+    "version": "1.1",
+    "status": "published",
+    "controls": [
+      {
+        "control_id": "NW-01",
+        "title": "Organizational context",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "business context",
+            "source": {
+              "page": 1,
+              "quote": "Element: business context"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-01 | Organizational context"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "low"
+      },
+      {
+        "control_id": "NW-02",
+        "title": "Security accountability",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "owner assigned",
+            "source": {
+              "page": 1,
+              "quote": "Element: owner assigned"
+            }
+          },
+          {
+            "text": "delegation record",
+            "source": {
+              "page": 1,
+              "quote": "Element: delegation record"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-02 | Security accountability"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-03",
+        "title": "Policy approval",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "approved security policy",
+            "source": {
+              "page": 1,
+              "quote": "Element: approved security policy"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-03 | Policy approval"
+        },
+        "max_age_days": 365,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-04",
+        "title": "Supplier risk oversight",
+        "domain": "Govern",
+        "required_elements": [
+          {
+            "text": "supplier risk register",
+            "source": {
+              "page": 1,
+              "quote": "Element: supplier risk register"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-04 | Supplier risk oversight"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "NW-05",
+        "title": "Asset inventory",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "asset inventory",
+            "source": {
+              "page": 1,
+              "quote": "Element: asset inventory"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-05 | Asset inventory"
+        },
+        "max_age_days": 30,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-06",
+        "title": "Risk assessment",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "risk assessment register",
+            "source": {
+              "page": 1,
+              "quote": "Element: risk assessment register"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-06 | Risk assessment"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-07",
+        "title": "Improvement tracking",
+        "domain": "Identify",
+        "required_elements": [
+          {
+            "text": "improvement register",
+            "source": {
+              "page": 1,
+              "quote": "Element: improvement register"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-07 | Improvement tracking"
+        },
+        "max_age_days": 180,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "medium"
+      },
+      {
+        "control_id": "NW-08",
+        "title": "Identity administration",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "identity lifecycle log",
+            "source": {
+              "page": 1,
+              "quote": "Element: identity lifecycle log"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-08 | Identity administration"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-09",
+        "title": "Authentication configuration",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "password policy",
+            "source": {
+              "page": 1,
+              "quote": "Element: password policy"
+            }
+          },
+          {
+            "text": "authentication configuration",
+            "source": {
+              "page": 1,
+              "quote": "Element: authentication configuration"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-09 | Authentication configuration"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-10",
+        "title": "Access review",
+        "domain": "Protect",
+        "required_elements": [
+          {
+            "text": "access review log",
+            "source": {
+              "page": 1,
+              "quote": "Element: access review log"
+            }
+          },
+          {
+            "text": "review signoff",
+            "source": {
+              "page": 1,
+              "quote": "Element: review signoff"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-10 | Access review"
+        },
+        "max_age_days": 90,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      },
+      {
+        "control_id": "NW-11",
+        "title": "Security alert triage",
+        "domain": "Detect",
+        "required_elements": [
+          {
+            "text": "triage log",
+            "source": {
+              "page": 1,
+              "quote": "Element: triage log"
+            }
+          }
+        ],
+        "source": {
+          "page": 1,
+          "quote": "Control: NW-11 | Security alert triage"
+        },
+        "max_age_days": 30,
+        "approval_required": true,
+        "owner_required": true,
+        "validity_basis": "stated",
+        "severity": "high"
+      }
+    ],
+    "uncertainties": [],
+    "filename": "northwind-v1-1.docx",
+    "synthetic": true
+  }
+]

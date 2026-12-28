@@ -1,0 +1,2 @@
+# Build progress
+Corrected Phase 1 local application: persistent API and worker, real file ingestion, synthetic framework library, scoped coverage engine, live adapter option, browser dashboard, reviewer package publication, verification, and runnable setup. Frontend production assets included; no Azure provisioning. Test results and remaining limitations in evaluation.md. Phase 2 requires separate scope, approval and deployment work.

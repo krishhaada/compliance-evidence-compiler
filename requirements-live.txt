@@ -1,0 +1,2 @@
+-r requirements.txt
+agent-framework-openai==1.19.1
